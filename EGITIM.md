@@ -24,7 +24,7 @@ Herkese açık GitHub deposunun kökünde README.md, pubspec.yaml, lib, assets, 
 | Asset, arama, filtre, GridView | `lib/widgets/shared.dart`, `lib/screens/catalog.dart`, `assets/images/` |
 | Ürün detayı ve sepet state simülasyonu | `lib/screens/detail.dart`, `lib/screens/cart.dart`, `lib/state/basket.dart` |
 | README, hedef Flutter sürümü, çalıştırma adımları | `README.md` |
-| Ekran görüntüleri | `screenshots/` altında 5 PNG |
+| Ekran görüntüleri | `screenshots/` altında 10 PNG (5 güncel, 5 geliştirme arşivi) |
 | Herkese açık GitHub teslimi | [MrTopraKK/krts-mini-katalog](https://github.com/MrTopraKK/krts-mini-katalog) — kaynakların depoda bulunduğunu kontrol edin |
 
 ### Son kontrol adımları
@@ -32,5 +32,5 @@ Herkese açık GitHub deposunun kökünde README.md, pubspec.yaml, lib, assets, 
 1. `flutter --version` ile hedef sürümü kontrol edin (Flutter 3.50.3 / Dart 3.14.3).
 2. `flutter pub get`, `flutter analyze --no-fatal-infos`, `flutter test` ve `flutter build apk --debug` komutlarını başarıyla çalıştırın. `material.dart` yönerge gereği korunmuştur; yeni SDK'nın bu içe aktarım için verdiği bilgi düzeyindeki uyarılar dış paket eklemeyi gerektirmez.
 3. Android cihazda ya da emülatörde `flutter run` ile ana ekran, arama, detay, sepete ekleme, adet değiştirme ve boşaltma akışlarını deneyin. Yeni yönetici girişi, sipariş ve stok döngüsünü, favoriler, karşılaştırma ve tema tercihini de test edin. Uygulamayı kapatıp yeniden açarak yerel kayıtları doğrulayın. Platform kodu değiştiği için tam yeniden derleme gerekir.
-4. GitHub deposunun public olduğunu, README'nin ve 5 ekran görüntüsünün göründüğünü kontrol edin. Actions sekmesindeki doğrulama iş akışını inceleyin.
+4. GitHub deposunun public olduğunu, README'nin ve 10 ekran görüntüsünün göründüğünü kontrol edin. Actions sekmesindeki doğrulama iş akışını inceleyin.
 5. Yalnızca bu kontroller tamamlandığında GitHub URL'sini teslim edin.

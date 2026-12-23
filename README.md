@@ -64,7 +64,21 @@ Eğitim yönergesine uygun olarak üçüncü taraf Flutter paketi kullanılmamı
 
 ## Ekran görüntüleri
 
-Aşağıdaki ekran görüntüleri ilk katalog sürümünü belgelemektedir; bu görüntüler eski fiyat biçimini gösterir. Güncel Türkçe/TL sürümü, alt navigasyon ve ek mağaza özellikleri Android emülatöründe doğrulanmıştır.
+### Güncel Türkçe ve TL sürümü
+
+24 Aralık 2026 tarihinde Android emülatöründe alınan görüntüler:
+
+| Ana sayfa | Türkçe ürün detayı | Sipariş geçmişi |
+| --- | --- | --- |
+| <img src="screenshots/06-tl-home.png" alt="Güncel ana sayfa" width="240"> | <img src="screenshots/07-tl-detail.png" alt="Türkçe ürün detayı" width="240"> | <img src="screenshots/08-tl-orders.png" alt="Demo sipariş geçmişi" width="240"> |
+
+| Yönetici paneli | Yönetici istatistikleri |
+| --- | --- |
+| <img src="screenshots/09-tl-admin.png" alt="Ürün ve stok yönetimi" width="240"> | <img src="screenshots/10-tl-statistics.png" alt="Satış ve stok istatistikleri" width="240"> |
+
+### İlk katalog sürümü (geliştirme arşivi)
+
+Aşağıdaki ilk beş görüntü önceki USD sürümünü belgelemektedir.
 
 | Ana sayfa | Ürün kataloğu | Ürün detayı |
 | --- | --- | --- |
@@ -136,7 +150,7 @@ flutter test
 flutter build apk --debug
 ```
 
-Mevcut test senaryoları ürün modeli, sepet hesaplamaları, arayüz akışları, yönetici PIN kontrolü, stok sınırları, sipariş onayı, favoriler, karşılaştırma, tema ve kayıtların yeniden yüklenmesini kapsar. Güncellenen kaynakların Dart analizinde hata veya uyarı bulunmamış, yalnızca `material.dart` için yönergeye bağlı bilgi iletileri görülmüştür. 20 ürünün, stok ve sipariş JSON verilerinin doğrulama betiği başarılıdır. GitHub Actions için analiz, test ve Android debug APK derlemesi içeren bir iş akışı hazırlanmıştır. Yerel doğrulama sonuçları, GitHub Actions çalışmasının sonucu yerine geçmez.
+Mevcut test senaryoları ürün modeli, sepet hesaplamaları, arayüz akışları, yönetici PIN kontrolü, stok sınırları, sipariş onayı, favoriler, karşılaştırma, tema ve kayıtların yeniden yüklenmesini kapsar. Güncellenen kaynakların Dart analizinde hata veya uyarı bulunmamış, yalnızca `material.dart` için yönergeye bağlı bilgi iletileri görülmüştür. 20 ürünün, stok ve sipariş JSON verilerinin doğrulama betiği başarılıdır. GitHub Actions için analiz, test ve Android debug APK derlemesi içeren bir iş akışı hazırlanmıştır. [GitHub Actions doğrulaması](https://github.com/MrTopraKK/krts-mini-katalog/actions/runs/51456253142) başarıyla tamamlandı: bağımlılıklar, analiz, testler ve Android debug APK derlemesi geçti.
 
 ### 24 Aralık 2026 — Android doğrulaması (önceki USD sürümü)
 
@@ -157,7 +171,7 @@ Test sırasında oluşturulan geçici katalog ürünü silindi; emülatörde dem
 
 ### Türkçe katalog ve Türk lirası
 
-20 ürünün açıklamaları, kısa tanıtım metinleri ve teknik özellikleri Türkçeleştirildi. Marka ve model adları korundu. Fiyatlar eğitim amaçlı sabit 1 USD = 45 TL örnek dönüşümüyle yerel JSON dosyasına yazıldı. Canlı kur kullanılmaz; bunlar gerçek satış fiyatları değildir. Fiyat gösterimi, arama ve filtreleme, karşılaştırma, sepet, yönetici fiyat girişleri, istatistikler ve sipariş geçmişi TL cinsindendir. Eski yerel kayıt (sürüm 1) bir kez TL'ye dönüştürülür; kaydedilmiş stok, sipariş, sepet ve tercihler korunur. Kullanıcının kendi düzenlediği ürün metinleri otomatik olarak değiştirilmez. Yukarıdaki temel sürüm ekran görüntüleri önceki USD sürümüne aittir. Güncelleme sonrasında dokuz otomatik testin tamamı geçti. Android emülatöründe yeni APK açıldı; 20 ürün, iPhone 15 Pro için 44.955 TL, Türkçe açıklama ve özellikler, 8 adet kalan stok, kayıtlı favori ve karşılaştırma seçimi doğrulandı. Önceden oluşturulan 2 adetlik demo sipariş geçmişte 89.910 TL olarak görüntülendi.
+20 ürünün açıklamaları, kısa tanıtım metinleri ve teknik özellikleri Türkçeleştirildi. Marka ve model adları korundu. Fiyatlar eğitim amaçlı sabit 1 USD = 45 TL örnek dönüşümüyle yerel JSON dosyasına yazıldı. Canlı kur kullanılmaz; bunlar gerçek satış fiyatları değildir. Fiyat gösterimi, arama ve filtreleme, karşılaştırma, sepet, yönetici fiyat girişleri, istatistikler ve sipariş geçmişi TL cinsindendir. Eski yerel kayıt (sürüm 1) bir kez TL'ye dönüştürülür; kaydedilmiş stok, sipariş, sepet ve tercihler korunur. Kullanıcının kendi düzenlediği ürün metinleri otomatik olarak değiştirilmez. İlk beş ekran görüntüsü önceki USD sürümüne, diğer beş görüntü güncel TL sürümüne aittir. Güncelleme sonrasında dokuz otomatik testin tamamı geçti. Android emülatöründe yeni APK açıldı; 20 ürün, iPhone 15 Pro için 44.955 TL, Türkçe açıklama ve özellikler, 8 adet kalan stok, kayıtlı favori ve karşılaştırma seçimi doğrulandı. Önceden oluşturulan 2 adetlik demo sipariş geçmişte 89.910 TL olarak görüntülendi.
 
 ## Sonuç
 
