@@ -8,11 +8,7 @@
 
 **Ek uygulama:** Ana sayfadan Yönetici panelini açın, demo PIN `1234` ile giriş yapın ve fiyatı 5.535 TL, stoku 2 adet olan yeni bir ürün ekleyin. Ürünü katalogdan sepete ekleyin. Yönetici panelinden fiyatını değiştirerek sepet toplamının güncellenmesini gözlemleyin. Sepette Siparişi tamamla düğmesine basıp önce vazgeçin, sonra onaylayın. Demo tamamlandığında sepet boşalmalı, stok düşmeli ve sipariş geçmişinde kayıt oluşmalıdır. İstatistiklerde sipariş toplamını kontrol edin. Favori ve karşılaştırma simgelerini, fiyat filtresini, sıralamayı, alt gezinmeyi ve karanlık modu deneyin. Uygulamayı kapatıp açtığınızda ürünler, stok, geçmiş, sepet ve tercihlerin korunmasını kontrol edin. Bu ek işlevler yönergede zorunlu değildir; gerçek ödeme veya güvenli hesap doğrulaması yapılmaz. Yerel kayıt, Flutter MethodChannel ve platformun kendi depolama mekanizması ile sağlanır.
 
-## Teslim kontrolü
-
-Herkese açık GitHub deposunun kökünde README.md, pubspec.yaml, lib, assets, android, ios, test ve screenshots bulunmalıdır. GitHub adresinin ve görsellerin oturumsuz tarayıcıda açıldığını kontrol edin. Yönerge gereği herkese açık depo URL'si ve ekran görüntüleri birlikte teslim edilmelidir. Özel anahtar, local.properties, SDK veya derleme önbelleği yüklemeyin.
-
-### Yönergeye göre proje kontrolü
+## Yönergeye göre proje kontrolü
 
 | Gereksinim | Projedeki karşılığı |
 |---|---|
@@ -27,7 +23,7 @@ Herkese açık GitHub deposunun kökünde README.md, pubspec.yaml, lib, assets, 
 | Ekran görüntüleri | `screenshots/` altında 10 PNG (5 güncel, 5 geliştirme arşivi) |
 | Herkese açık GitHub teslimi | [MrTopraKK/krts-mini-katalog](https://github.com/MrTopraKK/krts-mini-katalog) — kaynakların depoda bulunduğunu kontrol edin |
 
-### Son kontrol adımları
+## Son kontrol adımları
 
 1. `flutter --version` ile hedef sürümü kontrol edin (Flutter 3.50.3 / Dart 3.14.3).
 2. `flutter pub get`, `flutter analyze --no-fatal-infos`, `flutter test` ve `flutter build apk --debug` komutlarını başarıyla çalıştırın. `material.dart` yönerge gereği korunmuştur; yeni SDK'nın bu içe aktarım için verdiği bilgi düzeyindeki uyarılar dış paket eklemeyi gerektirmez.
