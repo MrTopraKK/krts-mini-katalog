@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name":"KRTS Group • Mini Katalog", "type":"dart", "request":"launch", "program":"lib/main.dart", "flutterMode":"debug"},
+    {"name":"Gün 1 • Hello World", "type":"dart", "request":"launch", "program":"example/hello_world.dart"}
+  ]
+}

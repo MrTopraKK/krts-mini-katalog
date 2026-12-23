@@ -4,7 +4,9 @@
 2. **Dart ve arayüz.** List ürünleri, Set tekil kategorileri, Map özellik ve adetleri tutar. Null güvenliği için sepetin kayıt olmayan ürünleri nasıl ele aldığına bakın. Ana sayfada Text, Container, Row, Column, Padding, margin, Expanded ve Align örneklerini bulun. Kartları, düğmeleri ve bilgi ekranındaki ListTile öğelerini inceleyin.
 3. **Navigasyon.** BuildContext widget'ın ağaçtaki konumunu gösterir. Hakkında ekranı Navigator.push ve MaterialPageRoute ile açılır. Adlandırılmış /catalog ve /product rotaları arguments ile ürün listesini veya seçilen ürünü alır. onGenerateRoute türleri denetler. Boş sepetten Navigator.pop ile geri dönün.
 4. **JSON.** assets/data/products.json dosyasını lib/data/catalog.dart içinde rootBundle ve jsonDecode ile okuyun. Product.fromJson ve toJson dönüşümünü testte izleyin. Image.asset görselleri yükler. ListView.builder ana sayfada ve sepette kullanılır. Aramada eşleşmeyen bir ifade girip filtreleri sıfırlayın.
-5. **Katalog.** Ana sayfadan kataloğa geçin. GridView kartlarında Telefon filtresini seçin. iPhone 15 Pro detayından ürünü sepete ekleyin. Miktarı ikiye yükselttiğinizde toplam 1998 dolar olmalıdır. Basket.change ile notifyListeners arasındaki ilişkiyi inceleyin. Sepeti boşaltın.
+5. **Katalog.** Ana sayfadan kataloğa geçin. GridView kartlarında Telefon filtresini seçin. iPhone 15 Pro detayından ürünü sepete ekleyin. Miktarı ikiye yükselttiğinizde toplam 89.910 TL olmalıdır. Basket.change ile notifyListeners arasındaki ilişkiyi inceleyin. Sepeti boşaltın.
+
+**Ek uygulama:** Ana sayfadan Yönetici panelini açın, demo PIN `1234` ile giriş yapın ve fiyatı 5.535 TL, stoku 2 adet olan yeni bir ürün ekleyin. Ürünü katalogdan sepete ekleyin. Yönetici panelinden fiyatını değiştirerek sepet toplamının güncellenmesini gözlemleyin. Sepette Siparişi tamamla düğmesine basıp önce vazgeçin, sonra onaylayın. Demo tamamlandığında sepet boşalmalı, stok düşmeli ve sipariş geçmişinde kayıt oluşmalıdır. İstatistiklerde sipariş toplamını kontrol edin. Favori ve karşılaştırma simgelerini, fiyat filtresini, sıralamayı, alt gezinmeyi ve karanlık modu deneyin. Uygulamayı kapatıp açtığınızda ürünler, stok, geçmiş, sepet ve tercihlerin korunmasını kontrol edin. Bu ek işlevler yönergede zorunlu değildir; gerçek ödeme veya güvenli hesap doğrulaması yapılmaz. Yerel kayıt, Flutter MethodChannel ve platformun kendi depolama mekanizması ile sağlanır.
 
 ## Teslim kontrolü
 
@@ -29,7 +31,6 @@ Herkese açık GitHub deposunun kökünde README.md, pubspec.yaml, lib, assets, 
 
 1. `flutter --version` ile hedef sürümü kontrol edin (Flutter 3.50.3 / Dart 3.14.3).
 2. `flutter pub get`, `flutter analyze --no-fatal-infos`, `flutter test` ve `flutter build apk --debug` komutlarını başarıyla çalıştırın. `material.dart` yönerge gereği korunmuştur; yeni SDK'nın bu içe aktarım için verdiği bilgi düzeyindeki uyarılar dış paket eklemeyi gerektirmez.
-3. Android cihazda ya da emülatörde `flutter run` ile ana ekran, arama, detay, sepete ekleme, adet değiştirme ve boşaltma akışlarını deneyin.
+3. Android cihazda ya da emülatörde `flutter run` ile ana ekran, arama, detay, sepete ekleme, adet değiştirme ve boşaltma akışlarını deneyin. Yeni yönetici girişi, sipariş ve stok döngüsünü, favoriler, karşılaştırma ve tema tercihini de test edin. Uygulamayı kapatıp yeniden açarak yerel kayıtları doğrulayın. Platform kodu değiştiği için tam yeniden derleme gerekir.
 4. GitHub deposunun public olduğunu, README'nin ve 5 ekran görüntüsünün göründüğünü kontrol edin. Actions sekmesindeki doğrulama iş akışını inceleyin.
 5. Yalnızca bu kontroller tamamlandığında GitHub URL'sini teslim edin.
-
